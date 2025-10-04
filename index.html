@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradient to CSS by SWC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <header class="app-header glow-text">
+      <h1>Gradient to CSS by SWC</span></h1>
+      <p class="subtitle">Design lush gradients and glowing UI then copy CSS instantly</p>
+    </header>
+
+    <main class="app-main">
+      <section class="controls card">
+        <h2>Gradient controls</h2>
+
+        <div class="control-row">
+          <label for="grad-type">Type</label>
+          <select id="grad-type">
+            <option value="linear">Linear</option>
+            <option value="radial">Radial</option>
+          </select>
+        </div>
+
+        <div class="control-row" id="angle-row">
+          <label for="angle">Angle</label>
+          <input id="angle" type="range" min="0" max="360" value="135" />
+          <span class="value" id="angle-value">135°</span>
+        </div>
+
+        <div class="stops-header">
+          <h3>Colour stops</h3>
+          <button id="add-stop" class="btn small">Add stop</button>
+        </div>
+        <div id="stops"></div>
+        <p class="hint">Tip: keep two to five stops for best results</p>
+
+        <div class="divider"></div>
+
+        <h2>Glow settings</h2>
+        <div class="control-row">
+          <label for="glow-intensity">Glow strength</label>
+          <input id="glow-intensity" type="range" min="0" max="100" value="45" />
+          <span class="value" id="glow-value">45</span>
+        </div>
+
+        <div class="control-row">
+          <label for="glow-radius">Glow radius</label>
+          <input id="glow-radius" type="range" min="5" max="80" value="35" />
+          <span class="value" id="radius-value">35</span>
+        </div>
+
+        <div class="buttons">
+          <button id="copy-css" class="btn primary">Copy CSS</button>
+          <button id="randomise" class="btn">Randomise</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <h2>Presets</h2>
+        <div class="preset-row">
+          <input id="preset-name" placeholder="Preset name" />
+          <button id="save-preset" class="btn">Save</button>
+        </div>
+        <ul id="presets" class="preset-list"></ul>
+      </section>
+
+      <section class="preview card">
+        <div id="canvas" class="preview-canvas">
+          <div class="demo-stack">
+            <div class="demo-card">
+              <h3 class="glow-text">Preview card</h3>
+              <p>Text sits on a soft glass panel with glow</p>
+              <div class="chip">Sample chip</div>
+              <div class="chip">CTA</div>
+              <div class="chip">Badge</div>
+            </div>
+
+            <button class="cta">Primary action</button>
+            <button class="cta ghost">Ghost action</button>
+          </div>
+        </div>
+
+        <div class="code card">
+          <h3>Generated CSS</h3>
+          <pre><code id="css-output">/* CSS appears here once you start tweaking */</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Built for creators who love colour and glow</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
