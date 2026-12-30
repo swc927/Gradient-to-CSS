@@ -22,3 +22,7 @@ index.html
 styles.css
 script.js
 ```
+
+## Tool update
+
+Reverse a linear gradient by rotating its angle by 180 degrees.

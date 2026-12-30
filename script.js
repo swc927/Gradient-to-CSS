@@ -256,3 +256,14 @@ function init(){
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
+// Reverse angle
+;(() => {
+  const field = id => document.getElementById(id);
+  const control = field('toolExtra');
+  control.addEventListener('click', () => {
+    const angle = field('angle');
+    angle.value = (+angle.value + 180) % 360;
+    angle.dispatchEvent(new Event('input', {bubbles:true}));
+  });
+})();
